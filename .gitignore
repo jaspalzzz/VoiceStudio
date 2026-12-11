@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Local data — never commit voice clips or generated audio
+voices/*
+!voices/.gitkeep
+output/*
+!output/.gitkeep
+
+# Env / secrets
+.env
+
+# OS
+.DS_Store
+
+# Claude Code local machine config (permissions, not shared)
+.claude/settings.local.json

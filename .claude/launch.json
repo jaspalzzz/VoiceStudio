@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "vibe-voice-ui",
+      "runtimeExecutable": ".venv/bin/vibe-voice",
+      "runtimeArgs": ["ui"],
+      "port": 7860
+    },
+    {
+      "name": "vibe-voice-ui-turbo",
+      "runtimeExecutable": "/usr/bin/env",
+      "runtimeArgs": ["VIBE_VOICE_MODEL=turbo", ".venv/bin/vibe-voice", "ui"],
+      "port": 7860
+    }
+  ]
+}
